@@ -18,7 +18,7 @@
 					"source": {
 						"type": "AzureSqlSource",
 						"sqlReaderQuery": {
-							"value": "select table_id,gold_table_name\nfrom ctrl.table_config\nwhere is_active =1 \nand stage = 'SILVER_TO_GOLD'",
+							"value": "select table_id,gold_table_name\nfrom ctrl.table_configs\nwhere is_active = 1\nand stage = 'SILVER_TO_GOLD'",
 							"type": "Expression"
 						},
 						"queryTimeout": "02:00:00",
