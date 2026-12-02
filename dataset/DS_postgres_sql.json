@@ -1,8 +1,0 @@
-{
-	"name": "DS_postgres_sql",
-	"properties": {
-		"annotations": [],
-		"type": "PostgreSqlV2Table",
-		"schema": []
-	}
-}
