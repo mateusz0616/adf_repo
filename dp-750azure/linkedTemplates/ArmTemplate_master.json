@@ -11,6 +11,10 @@
 			"type": "string",
 			"defaultValue": "1127-083913-q9c6r8al"
 		},
+		"HttpServer_http_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://raw.githubusercontent.com"
+		},
 		"LS_ADLS_properties_typeProperties_url": {
 			"type": "string",
 			"defaultValue": "https://lakegen2storage.dfs.core.windows.net/"
@@ -69,6 +73,9 @@
 				"parameters": {
 					"factoryName": {
 						"value": "[parameters('factoryName')]"
+					},
+					"HttpServer_http_properties_typeProperties_url": {
+						"value": "[parameters('HttpServer_http_properties_typeProperties_url')]"
 					},
 					"LS_ADLS_properties_typeProperties_url": {
 						"value": "[parameters('LS_ADLS_properties_typeProperties_url')]"

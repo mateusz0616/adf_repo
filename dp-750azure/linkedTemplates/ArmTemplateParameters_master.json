@@ -8,6 +8,9 @@
 		"AzureDatabricks_properties_typeProperties_existingClusterId": {
 			"value": "1127-083913-q9c6r8al"
 		},
+		"HttpServer_http_properties_typeProperties_url": {
+			"value": "https://raw.githubusercontent.com"
+		},
 		"LS_ADLS_properties_typeProperties_url": {
 			"value": "https://lakegen2storage.dfs.core.windows.net/"
 		},
