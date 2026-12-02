@@ -1,10 +1,6 @@
 {
 	"name": "DS_csv_Binary",
 	"properties": {
-		"linkedServiceName": {
-			"referenceName": "LS_ADLS",
-			"type": "LinkedServiceReference"
-		},
 		"parameters": {
 			"folder": {
 				"type": "string"
