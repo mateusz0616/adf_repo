@@ -7,45 +7,21 @@
 			"metadata": "Data Factory name",
 			"defaultValue": "dp-750azure"
 		},
-		"AzureDatabricks_properties_typeProperties_existingClusterId": {
-			"type": "string",
-			"defaultValue": "1127-083913-q9c6r8al"
-		},
-		"HttpServer_http_properties_typeProperties_url": {
-			"type": "string",
-			"defaultValue": "https://raw.githubusercontent.com"
-		},
-		"LS_ADLS_properties_typeProperties_url": {
-			"type": "string",
-			"defaultValue": "https://lakegen2storage.dfs.core.windows.net/"
-		},
-		"LS_AzureSqlDatabase_properties_typeProperties_server": {
-			"type": "string",
-			"defaultValue": "projest-dp750.database.windows.net"
-		},
-		"LS_AzureSqlDatabase_properties_typeProperties_database": {
-			"type": "string",
-			"defaultValue": "sql-practise-dp750"
-		},
-		"LS_AzureSqlDatabase_properties_typeProperties_userName": {
-			"type": "string",
-			"defaultValue": "admina"
-		},
-		"LS_KeyVault_properties_typeProperties_baseUrl": {
+		"AzureKeyVault1_properties_typeProperties_baseUrl": {
 			"type": "string",
 			"defaultValue": "https://project-keyvault1.vault.azure.net/"
 		},
-		"LS_PostgreSql_properties_typeProperties_server": {
+		"AzureSqlDatabase1_properties_typeProperties_server": {
 			"type": "string",
-			"defaultValue": "ep-shiny-unit-bgz0w53q-pooler.c-9.eu-central-1.aws.neon.tech"
+			"defaultValue": "projest-dp750.database.windows.net"
 		},
-		"LS_PostgreSql_properties_typeProperties_database": {
+		"AzureSqlDatabase1_properties_typeProperties_database": {
 			"type": "string",
-			"defaultValue": "neondb"
+			"defaultValue": "sql-practise-dp750"
 		},
-		"LS_PostgreSql_properties_typeProperties_username": {
+		"AzureSqlDatabase1_properties_typeProperties_userName": {
 			"type": "string",
-			"defaultValue": "neondb_owner"
+			"defaultValue": "admina"
 		},
 		"containerUri": {
 			"type": "string",
@@ -74,35 +50,17 @@
 					"factoryName": {
 						"value": "[parameters('factoryName')]"
 					},
-					"HttpServer_http_properties_typeProperties_url": {
-						"value": "[parameters('HttpServer_http_properties_typeProperties_url')]"
+					"AzureKeyVault1_properties_typeProperties_baseUrl": {
+						"value": "[parameters('AzureKeyVault1_properties_typeProperties_baseUrl')]"
 					},
-					"LS_ADLS_properties_typeProperties_url": {
-						"value": "[parameters('LS_ADLS_properties_typeProperties_url')]"
+					"AzureSqlDatabase1_properties_typeProperties_server": {
+						"value": "[parameters('AzureSqlDatabase1_properties_typeProperties_server')]"
 					},
-					"LS_KeyVault_properties_typeProperties_baseUrl": {
-						"value": "[parameters('LS_KeyVault_properties_typeProperties_baseUrl')]"
+					"AzureSqlDatabase1_properties_typeProperties_database": {
+						"value": "[parameters('AzureSqlDatabase1_properties_typeProperties_database')]"
 					},
-					"AzureDatabricks_properties_typeProperties_existingClusterId": {
-						"value": "[parameters('AzureDatabricks_properties_typeProperties_existingClusterId')]"
-					},
-					"LS_AzureSqlDatabase_properties_typeProperties_server": {
-						"value": "[parameters('LS_AzureSqlDatabase_properties_typeProperties_server')]"
-					},
-					"LS_AzureSqlDatabase_properties_typeProperties_database": {
-						"value": "[parameters('LS_AzureSqlDatabase_properties_typeProperties_database')]"
-					},
-					"LS_AzureSqlDatabase_properties_typeProperties_userName": {
-						"value": "[parameters('LS_AzureSqlDatabase_properties_typeProperties_userName')]"
-					},
-					"LS_PostgreSql_properties_typeProperties_server": {
-						"value": "[parameters('LS_PostgreSql_properties_typeProperties_server')]"
-					},
-					"LS_PostgreSql_properties_typeProperties_database": {
-						"value": "[parameters('LS_PostgreSql_properties_typeProperties_database')]"
-					},
-					"LS_PostgreSql_properties_typeProperties_username": {
-						"value": "[parameters('LS_PostgreSql_properties_typeProperties_username')]"
+					"AzureSqlDatabase1_properties_typeProperties_userName": {
+						"value": "[parameters('AzureSqlDatabase1_properties_typeProperties_userName')]"
 					}
 				}
 			},
