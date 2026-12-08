@@ -17,6 +17,9 @@
 		"AzureSqlDatabase1_properties_typeProperties_userName": {
 			"value": "admina"
 		},
+		"LS_ADLS_properties_typeProperties_url": {
+			"value": "https://lakegen2storage.dfs.core.windows.net/"
+		},
 		"containerUri": {
 			"value": ""
 		},
