@@ -46,7 +46,11 @@
 						"referenceName": "DS_SQL_SERVER",
 						"type": "DatasetReference",
 						"parameters": {
-							"table_name": "Customers"
+							"table_name": {
+								"value": "@pipeline().parameters.table_name",
+								"type": "Expression"
+							},
+							"container": "dbo"
 						}
 					}
 				],
@@ -55,12 +59,21 @@
 						"referenceName": "DelimitedText1",
 						"type": "DatasetReference",
 						"parameters": {
-							"table_name": "my_table_v1"
+							"table_name": {
+								"value": "@pipeline().parameters.table_name",
+								"type": "Expression"
+							}
 						}
 					}
 				]
 			}
 		],
+		"parameters": {
+			"table_name": {
+				"type": "string",
+				"defaultValue": "customers"
+			}
+		},
 		"annotations": []
 	}
 }
