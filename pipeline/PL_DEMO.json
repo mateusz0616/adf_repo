@@ -22,7 +22,11 @@
 					},
 					"dataset": {
 						"referenceName": "DS_SQL_SERVER",
-						"type": "DatasetReference"
+						"type": "DatasetReference",
+						"parameters": {
+							"table_name": "dfdf",
+							"container": "fdf"
+						}
 					},
 					"firstRowOnly": false
 				}
