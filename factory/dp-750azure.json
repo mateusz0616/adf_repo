@@ -1,0 +1,12 @@
+{
+	"name": "dp-750azure",
+	"properties": {
+		"globalParameters": {
+			"email_address": {
+				"type": "string",
+				"value": "matvey0616@gmail.com"
+			}
+		}
+	},
+	"location": "polandcentral"
+}
