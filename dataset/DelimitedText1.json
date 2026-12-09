@@ -5,12 +5,20 @@
 			"referenceName": "LS_ADLS",
 			"type": "LinkedServiceReference"
 		},
+		"parameters": {
+			"table_name": {
+				"type": "string"
+			}
+		},
 		"annotations": [],
 		"type": "DelimitedText",
 		"typeProperties": {
 			"location": {
 				"type": "AzureBlobFSLocation",
-				"folderPath": "output",
+				"folderPath": {
+					"value": "@dataset().table_name",
+					"type": "Expression"
+				},
 				"fileSystem": "demo-contaienr"
 			},
 			"columnDelimiter": ",",

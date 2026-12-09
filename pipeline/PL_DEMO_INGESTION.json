@@ -44,13 +44,19 @@
 				"inputs": [
 					{
 						"referenceName": "DS_SQL_SERVER",
-						"type": "DatasetReference"
+						"type": "DatasetReference",
+						"parameters": {
+							"table_name": "Customers"
+						}
 					}
 				],
 				"outputs": [
 					{
 						"referenceName": "DelimitedText1",
-						"type": "DatasetReference"
+						"type": "DatasetReference",
+						"parameters": {
+							"table_name": "my_table_v1"
+						}
 					}
 				]
 			}
